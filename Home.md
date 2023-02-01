@@ -3,4 +3,6 @@
   <span>Simple Soft Products</span>
 </h1>
 
-Welkom
+Welkom in de wiki van de Simple Soft Products stage project.
+
+<h2 id="inhoud">Inhoud</h2>
