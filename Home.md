@@ -5,6 +5,6 @@
 
 Welkom in de wiki van de Simple Soft Products stage project.
 
-<h2 id="inhoud">📦 Inhoud</h2>
+<h2 id="inhoud">🧠 Opdracht</h2>
 
 - [Opdracht 1]()
